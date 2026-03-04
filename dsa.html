@@ -1,0 +1,91 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DSA Concepts | CSE Student Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+<div class="title-row">
+<h1>CSE Student Dashboard</h1>
+<div class="chip"><span class="dot"></span> Pattern library</div>
+</div>
+<nav class="nav">
+<a href="index.html">Home</a>
+<a href="tasks.html">Tasks</a>
+<a href="dsa.html" class="active">DSA Concepts</a>
+<a href="dsa-progress.html">DSA Progress</a>
+<a href="subjects.html">Daily Subjects</a>
+<a href="projects.html">Projects</a>
+<a href="notes.html">Notes</a>
+<a href="career.html">Career Prep</a>
+<a href="games.html">Games</a>
+<a href="progress.html">Progress</a>
+</nav>
+</header>
+
+<main class="page">
+<section class="box section-page">
+<h2>DSA Problem Storage</h2>
+<div class="form-grid">
+<div class="full">
+<label for="problemNameLink">Problem Name & Link</label>
+<input id="problemNameLink" placeholder="e.g., LeetCode 1. Two Sum - https://...">
+</div>
+<div>
+<label for="problemTopic">Topic/Pattern</label>
+<input id="problemTopic" placeholder="Array / Hash Map">
+</div>
+<div>
+<label for="problemDifficulty">Difficulty</label>
+<select id="problemDifficulty">
+<option value="">Optional</option>
+<option>Easy</option>
+<option>Medium</option>
+<option>Hard</option>
+</select>
+</div>
+<div>
+<label for="problemStatus">Status</label>
+<select id="problemStatus">
+<option value="">Optional</option>
+<option>Not Started</option>
+<option>In Progress</option>
+<option>Solved</option>
+<option>Needs Review</option>
+</select>
+</div>
+<div class="full">
+<label for="problemInsight">Key Insight/Approach</label>
+<textarea id="problemInsight" rows="3" placeholder="How to solve it in short"></textarea>
+</div>
+<div>
+<label for="problemTime">Complexity Time</label>
+<input id="problemTime" placeholder="O(n)">
+</div>
+<div>
+<label for="problemSpace">Complexity Space</label>
+<input id="problemSpace" placeholder="O(1)">
+</div>
+<div class="full">
+<label for="problemMistakes">Key Mistakes</label>
+<textarea id="problemMistakes" rows="2" placeholder="Common mistakes you made"></textarea>
+</div>
+</div>
+<div class="action-row">
+<button onclick="addDSAProblem()">Save Problem</button>
+</div>
+</section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+

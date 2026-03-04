@@ -1,0 +1,88 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Games | CSE Student Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+<div class="title-row">
+<h1>CSE Student Dashboard</h1>
+<div class="chip"><span class="dot"></span> Brain break</div>
+</div>
+<nav class="nav">
+<a href="index.html">Home</a>
+<a href="tasks.html">Tasks</a>
+<a href="dsa.html">DSA Concepts</a>
+<a href="dsa-progress.html">DSA Progress</a>
+<a href="subjects.html">Daily Subjects</a>
+<a href="projects.html">Projects</a>
+<a href="notes.html">Notes</a>
+<a href="career.html">Career Prep</a>
+<a href="games.html" class="active">Games</a>
+<a href="progress.html">Progress</a>
+</nav>
+</header>
+
+<main class="page">
+<section class="box section-page">
+<h2>Rock Paper Scissors</h2>
+<div class="choice-row">
+<button onclick="playRPS('Rock')">Rock</button>
+<button onclick="playRPS('Paper')">Paper</button>
+<button onclick="playRPS('Scissors')">Scissors</button>
+</div>
+<p class="status-text" id="rpsResult">Choose a move to start.</p>
+<div class="stats-grid">
+<div class="stat"><div class="label">Wins</div><div class="value" id="rpsWins">0</div></div>
+<div class="stat"><div class="label">Losses</div><div class="value" id="rpsLosses">0</div></div>
+<div class="stat"><div class="label">Draws</div><div class="value" id="rpsDraws">0</div></div>
+</div>
+</section>
+
+<section class="box section-page">
+<h2>Guess The Number (1-100)</h2>
+<div class="input-row">
+<input id="guessInput" type="number" min="1" max="100" placeholder="Enter a number">
+<button onclick="submitGuess()">Guess</button>
+<button onclick="resetGuessGame()">Reset</button>
+</div>
+<p class="status-text" id="guessResult">Try to guess the hidden number.</p>
+<div class="stats-grid">
+<div class="stat"><div class="label">Attempts</div><div class="value" id="guessAttempts">0</div></div>
+<div class="stat"><div class="label">Best Score</div><div class="value" id="guessBest">-</div></div>
+</div>
+</section>
+
+<section class="box section-page">
+<h2>Sudoku</h2>
+<div id="sudokuGrid" class="sudoku-grid"></div>
+<div class="choice-row">
+<button onclick="checkSudoku()">Check</button>
+<button onclick="resetSudoku()">Reset</button>
+<button onclick="revealSudoku()">Reveal</button>
+</div>
+<p class="status-text" id="sudokuResult">Fill the empty cells and press Check.</p>
+</section>
+
+<section class="box section-page">
+<h2>Tic Tac Toe (vs Computer)</h2>
+<div id="tttBoard" class="ttt-board"></div>
+<div class="choice-row">
+<button onclick="resetTTT()">New Game</button>
+</div>
+<p class="status-text" id="tttResult">Your turn (X).</p>
+<div class="stats-grid">
+<div class="stat"><div class="label">Wins</div><div class="value" id="tttWins">0</div></div>
+<div class="stat"><div class="label">Losses</div><div class="value" id="tttLosses">0</div></div>
+<div class="stat"><div class="label">Draws</div><div class="value" id="tttDraws">0</div></div>
+</div>
+</section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
+

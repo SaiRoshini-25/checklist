@@ -1,0 +1,77 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Career Prep | CSE Student Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+<div class="title-row">
+<h1>CSE Student Dashboard</h1>
+<div class="chip"><span class="dot"></span> Career prep hub</div>
+</div>
+<nav class="nav">
+<a href="index.html">Home</a>
+<a href="tasks.html">Tasks</a>
+<a href="dsa.html">DSA Concepts</a>
+<a href="dsa-progress.html">DSA Progress</a>
+<a href="subjects.html">Daily Subjects</a>
+<a href="projects.html">Projects</a>
+<a href="notes.html">Notes</a>
+<a href="career.html" class="active">Career Prep</a>
+<a href="games.html">Games</a>
+<a href="progress.html">Progress</a>
+</nav>
+</header>
+
+<main class="page">
+<section class="box section-page">
+<h2>Internship Applications</h2>
+<div class="form-grid">
+<div>
+<label for="companyInput">Company</label>
+<input id="companyInput" placeholder="e.g., Google">
+</div>
+<div>
+<label for="roleInput">Role</label>
+<input id="roleInput" placeholder="SDE Intern">
+</div>
+<div>
+<label for="appStatusInput">Status</label>
+<select id="appStatusInput">
+<option>Applied</option>
+<option>OA Scheduled</option>
+<option>Interview</option>
+<option>Rejected</option>
+<option>Offer</option>
+</select>
+</div>
+<div>
+<label for="appDateInput">Date</label>
+<input id="appDateInput" type="date">
+</div>
+<div class="full">
+<label for="appNoteInput">Note</label>
+<textarea id="appNoteInput" rows="2" placeholder="Referral, OA link, reminders..."></textarea>
+</div>
+</div>
+<div class="action-row">
+<button onclick="addCareerApp()">Save Application</button>
+</div>
+<div id="careerAppList" class="entry-list"></div>
+</section>
+
+<section class="box section-page">
+<h2>Core CS Revision Tracker</h2>
+<div id="coreTracker" class="entry-card"></div>
+</section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
